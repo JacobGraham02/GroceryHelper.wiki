@@ -2,14 +2,14 @@ Terms of Service:
 
 These Terms of Service ("Terms") govern your use of the [App Name] mobile application ("App") operated by [Your Company Name] ("us", "we", or "our").
 
-    Acceptance of Terms:
-        By accessing or using the App, you agree to be bound by these Terms. If you disagree with any part of the Terms, you may not access the App.
+ Acceptance of Terms:
+    By accessing or using the App, you agree to be bound by these Terms. If you disagree with any part of the Terms, you may not access the App.
 
-    Use of the App:
-        You must be at least 13 years old to use the App. By using the App, you represent that you are at least 13 years old.
+ Use of the App:
+    You must be at least 13 years old to use the App. By using the App, you represent that you are at least 13 years old.
         You are responsible for maintaining the confidentiality of your login information. You agree not to share your login credentials with anyone else.
 
-    User Accounts:
+ User Accounts:
         To access certain features of the App, you may be required to create an account. You agree to provide accurate and complete information when creating your account.
         You are solely responsible for any activity that occurs under your account. You agree to notify us immediately of any unauthorized use of your account or any other breach of security.
 
