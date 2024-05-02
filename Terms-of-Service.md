@@ -9,17 +9,17 @@ These Terms of Service ("Terms") govern your use of the [App Name] mobile applic
       You must be at least 13 years old to use the App. By using the App, you represent that you are at least 13 years old.
         You are responsible for maintaining the confidentiality of your login information. You agree not to share your login credentials with anyone else.
 
- User Accounts:
-        To access certain features of the App, you may be required to create an account. You agree to provide accurate and complete information when    creating your account.
+    User Accounts:
+      To access certain features of the App, you may be required to create an account. You agree to provide accurate and complete information when    creating your account.
         You are solely responsible for any activity that occurs under your account. You agree to notify us immediately of any unauthorized use of your account or any other breach of security.
 
- Privacy:
+    Privacy:
         Our collection and use of personal information are governed by our Privacy Policy. By using the App, you consent to our collection and use of personal information as outlined in the Privacy Policy.
 
- Intellectual Property:
+    Intellectual Property:
         The App and its original content, features, and functionality are owned by [Your Company Name] and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
 
- Prohibited Activities:
+    Prohibited Activities:
         You agree not to engage in any of the following prohibited activities:
             Use the App for any unlawful purpose.
             Attempt to gain unauthorized access to any part of the App.
