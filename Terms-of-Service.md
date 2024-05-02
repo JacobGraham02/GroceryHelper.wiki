@@ -1,6 +1,6 @@
 # Terms of Service
 
-These Terms of Service ("Terms") govern your use of the [App Name] mobile application ("App") operated by [Your Company Name] ("us", "we", or "our").
+These Terms of Service ("Terms") govern your use of the Grocery Helper mobile application ("App") operated by jakegraham54@gmail.com ("us", "we", or "our").
 
 ## Acceptance of Terms
 
@@ -22,7 +22,7 @@ Our collection and use of personal information are governed by our Privacy Polic
 
 ## Intellectual Property
 
-The App and its original content, features, and functionality are owned by [Your Company Name] and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
+The App and its original content, features, and functionality are owned by jakegraham54@gmail.com and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
 
 ## Prohibited Activities
 
@@ -43,7 +43,7 @@ In no event shall we be liable for any indirect, incidental, special, consequent
 
 ## Governing Law
 
-These Terms shall be governed by and construed in accordance with the laws of [Your Country], without regard to its conflict of law provisions.
+These Terms shall be governed by and construed in accordance with the laws of Canada, without regard to its conflict of law provisions.
 
 ## Changes to Terms
 
@@ -51,6 +51,6 @@ We reserve the right to update or change these Terms at any time. Your continued
 
 ## Contact Us
 
-If you have any questions about these Terms, please contact us at [Contact Information].
+If you have any questions about these Terms, please contact us at jakegraham54@gmail.com.
 
 By using this App, you acknowledge that you have read, understood, and agree to be bound by these Terms.
